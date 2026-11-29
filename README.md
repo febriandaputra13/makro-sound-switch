@@ -72,18 +72,27 @@ Play/Pause toggles playback in the active compatible media player. Mute/Unmute t
 
 ## Portable settings
 
-Scenarios and app preferences are saved beside the EXE:
+The app automatically creates `config\scenarios.xml` when you first save a scenario or app settings. You do not need to create this file yourself. A fresh download starts with default settings and no scenarios.
+
+The `config` folder is always beside the EXE, wherever you keep the app:
 
 ```text
 Makro Sound Switch V1.0.exe
 config/
   scenarios.xml
-  scenarios.xml.bak
 ```
 
-Copy the EXE and the `config` folder together when moving the app. The config folder is personal and is excluded from this repository.
+`scenarios.xml` contains your named scenarios, shortcut keys, ordered features, selected audio devices, and app settings. A `scenarios.xml.bak` file may also appear as a recovery backup; it is optional when transferring the app. Your personal config and scenarios are excluded from this GitHub repository.
 
-The optional Windows-startup setting uses a per-user registry entry. After moving the app to another location or computer, save that setting again to register its new path.
+### Transfer to another computer
+
+1. Exit the app using the system tray menu's **Exit** command before copying its files.
+2. Copy **Makro Sound Switch V1.0.exe** and the entire **config** folder together to a writable folder on the other computer. Only `config\scenarios.xml` is required from the config folder; backup files are optional.
+3. Run the copied EXE. It loads your saved scenarios and settings automatically. The app normally starts hidden; double-click its tray icon or run the EXE again to open the window.
+4. Open your scenarios and check their Output and Input selections. Audio devices and their Windows IDs can differ between computers, so select the new computer's devices and save if needed. Your scenario names, shortcuts, and other features remain saved.
+5. If you want automatic startup, open **Settings**, enable **Run when Windows starts**, and save on the new computer. Windows startup registration is specific to each computer and is not transferred with the config file. Save this setting again if you move the app to a different folder too.
+
+Keep the EXE and its `config` folder together when moving or backing up the app. Copying only the EXE starts a fresh setup without your saved scenarios.
 
 ## Closing the window
 
