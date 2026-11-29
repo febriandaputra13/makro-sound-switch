@@ -36,7 +36,7 @@ Windows 10 or 11 with .NET Framework 4.8 is recommended.
 
 1. On this repository page, click **Code → Download ZIP**.
 2. Right-click the downloaded ZIP and choose **Extract All**. Extract it to a folder where you can save files.
-3. Open the extracted folder and double-click **Makro Sound Switch V1.0.exe**. Run it from the extracted folder, not from inside the ZIP.
+3. Open the extracted folder and double-click **Makro Sound Switch.exe**. Run it from the extracted folder, not from inside the ZIP.
 4. The app starts hidden in the background. Find its slider icon in the Windows system tray; it may be under the **^** arrow. Double-click the icon to open the app. Running the EXE again also opens the existing instance.
 5. Create a scenario and save it. The app creates a `config` folder beside the EXE to store your scenarios and settings.
 
@@ -53,7 +53,7 @@ powershell -File .\build.ps1
 The script uses the Windows C# compiler, requires no third-party packages, and creates:
 
 ```text
-dist\Makro Sound Switch V1.0.exe
+dist\Makro Sound Switch.exe
 ```
 
 The build also updates the ready-to-run EXE at the repository root. Double-click either copy to run the app.
@@ -77,7 +77,7 @@ The app automatically creates `config\scenarios.xml` when you first save a scena
 The `config` folder is always beside the EXE, wherever you keep the app:
 
 ```text
-Makro Sound Switch V1.0.exe
+Makro Sound Switch.exe
 config/
   scenarios.xml
 ```
@@ -87,7 +87,7 @@ config/
 ### Transfer to another computer
 
 1. Exit the app using the system tray menu's **Exit** command before copying its files.
-2. Copy **Makro Sound Switch V1.0.exe** and the entire **config** folder together to a writable folder on the other computer. Only `config\scenarios.xml` is required from the config folder; backup files are optional.
+2. Copy **Makro Sound Switch.exe** and the entire **config** folder together to a writable folder on the other computer. Only `config\scenarios.xml` is required from the config folder; backup files are optional.
 3. Run the copied EXE. It loads your saved scenarios and settings automatically. The app normally starts hidden; double-click its tray icon or run the EXE again to open the window.
 4. Open your scenarios and check their Output and Input selections. Audio devices and their Windows IDs can differ between computers, so select the new computer's devices and save if needed. Your scenario names, shortcuts, and other features remain saved.
 5. If you want automatic startup, open **Settings**, enable **Run when Windows starts**, and save on the new computer. Windows startup registration is specific to each computer and is not transferred with the config file. Save this setting again if you move the app to a different folder too.
