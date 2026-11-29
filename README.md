@@ -42,12 +42,6 @@ Choose how the window closes, start hidden, and optionally run the app when Wind
 
 ![App settings with close behavior and startup options](assets/screenshots/settings.png)
 
-### Delete confirmation
-
-Deleting a scenario, key, or feature asks for confirmation. Press Enter to delete or Escape to cancel.
-
-![Delete confirmation with Cancel and a red Delete button](assets/screenshots/delete-confirmation.png)
-
 ## A simple setup
 
 | Scenario | Shortcut | Actions |
